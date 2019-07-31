@@ -1,4 +1,3 @@
-Welcome to the Emerge-Alumnae-Scrapers wiki!
 Full List of Available Python Files
 * arizona-scraper.py
 * colorado-scraper.py
