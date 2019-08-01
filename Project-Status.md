@@ -6,6 +6,7 @@ Full List of Available Python Files
 * kentucky-scraper.py
 * maine-scraper.py
 * maryland-scraper.py
+* massachusetts-scraper.py
 * michigan-scraper.py
 * nevada-scraper.py
 * newjersey-scraper.py
